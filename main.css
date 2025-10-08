@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header {
+    background-color: #fff;
+    padding: 45px 0;
+    box-shadow: 0 2px 4px 3px #00000067;
+}
+
+.nav__links {
+    display: flex;
+    gap: 30px;
+    font-size: 18px;
+}
+
+select {
+    font-size: 36px;
+    border: none;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    outline: none;
+}
+
+.main_container {
+    max-width: 650px;
+    height: 786px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 65px;
+    border: 2px solid rgb(88, 88, 88);
+    box-shadow: gray 0px 4px 4px;
+    margin-top: 46px;
+    border-radius: 50px;
+    border: 1px solid #00000029;
+}
+
+.a {
+    color: #f0400f;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.main_box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main_box2 {
+    font-size: 24px;
+    color: #0E0D5D;
+    text-align: center;
+    margin-top: 127px;
+}
+
+.btn {
+    width: 255px;
+    height: 54px;
+    border: none;
+    font-size: 28px;
+    font-weight: 700;
+    color: #757575;
+    margin-top: 35px;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    color: black;
+    transition: 0.5s ease-in-out;
+}
+
+.parol2 {
+    border: none;
+    outline: none;
+    font-size: 30px;
+}
+
+.main_box4 {
+    width: 325px;
+    opacity: 1;
+    top: 736px;
+    left: 510px;
+    font-weight: 500;
+    font-size: 24px;
+    padding-top: 39px;
+}
+
+.code {
+    text-align: center;
+    width: 530px;
+    height: 33px;
+    top: 804px;
+    left: 608px;
+    opacity: 1;
+    font-family: 'Inter', sans-serif;
+    color: #000000A3;
+}
+.parol{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 533px;
+    padding: 10px;
+    border: 1px solid #75757530;
+}
+.tasdiqlash{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+font-family: 'Inter', sans-serif;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.tasdiqlash__ruxsat{
+    width: 202px;
+height: 67px;
+top: 868px;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+color: #fff;
+left: 785px;
+opacity: 1;
+border-radius: 20px;
+background-color: #F69E86;
+}
